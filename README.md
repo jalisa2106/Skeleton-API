@@ -45,4 +45,28 @@ Skeleton API solves this by sitting natively in your browser's sidebar. It reads
 Computer Science Student at Charusat University
 Full-Stack, AI/ML, and Generative AI Developer
 <!--TRACKER_START-->
+### Project snapshot
+
+**Total commits:** 15
+
+**Contributors:** Jalisa Malik (15)
+
+**Languages:** JavaScript 87.5% · CSS 10.5% · HTML 2.0%
+
+### Latest commits
+
+| Commit | Message | Author | Date |
+|---|---|---|---|
+| [`2a986a0`](https://github.com/jalisa2106/Skeleton-API/commit/2a986a0cf9645655cd4987aaefa97d7115090825) | ci: add README tracker | Jalisa Malik | 2026-12-27 |
+| [`74873f6`](https://github.com/jalisa2106/Skeleton-API/commit/74873f6c50dd331a66d28bc8dc889483e04bf207) | Update README.md | jalisa2106 | 2026-06-09 |
+| [`03884d8`](https://github.com/jalisa2106/Skeleton-API/commit/03884d809d873ab32d02ff5bd7eac87062c297b6) | Update README.md | jalisa2106 | 2026-06-03 |
+| [`1d4ef4a`](https://github.com/jalisa2106/Skeleton-API/commit/1d4ef4a11002ac6b860ce1597d1711316cc1709b) | updated readme.md | Jalisa Malik | 2026-03-25 |
+| [`9c3a8c7`](https://github.com/jalisa2106/Skeleton-API/commit/9c3a8c74b80fb0b21b1958aa4b567327fe4bdda5) | updated the logo | Jalisa Malik | 2026-03-20 |
+| [`8f74652`](https://github.com/jalisa2106/Skeleton-API/commit/8f74652f02bfbe7ec823f56946b354d10d035234) | made some changes in md files | Jalisa Malik | 2026-03-20 |
+| [`1b45fed`](https://github.com/jalisa2106/Skeleton-API/commit/1b45fedd0bfdf2403a9bfff2f106cb456ce53198) | added PRIVACY>md | Jalisa Malik | 2026-03-20 |
+| [`8bcae72`](https://github.com/jalisa2106/Skeleton-API/commit/8bcae7249557d9b10c4d9f4f3bcba9c4eb9e257d) | changed icon | Jalisa Malik | 2026-03-20 |
+| [`8c05921`](https://github.com/jalisa2106/Skeleton-API/commit/8c059216fd2af24858b9f226bc4fd43fb36027aa) | added logo | Jalisa Malik | 2026-03-20 |
+| [`30af6e3`](https://github.com/jalisa2106/Skeleton-API/commit/30af6e3db9cd52334c799da09989bd7a83aa0cce) | updated the thee | Jalisa Malik | 2026-03-20 |
+
+<sub>Tracker last ran: 27 Dec 2026, 04:29 PM IST</sub>
 <!--TRACKER_END-->
